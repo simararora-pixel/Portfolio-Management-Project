@@ -1,81 +1,90 @@
-<mxfile host="app.diagrams.net" modified="2026-09-14T00:00:00.000Z" version="24.7.17">
+<mxfile host="app.diagrams.net">
   <diagram id="portfomax-activity" name="PortfoMax Activity Diagram">
-    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1144" dy="624" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
-        <mxCell id="0"/>
-        <mxCell id="1" parent="0"/>
-
-        <mxCell id="title" value="PortfoMax – Activity Diagram" style="text;html=1;strokeColor=none;fillColor=none;fontStyle=1;fontSize=18;" vertex="1" parent="1">
-          <mxGeometry x="270" y="20" width="300" height="30" as="geometry"/>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontStyle=1;fontSize=18;" value="FinVest – Activity Diagram" vertex="1">
+          <mxGeometry height="30" width="300" x="270" y="20" as="geometry" />
         </mxCell>
-
-        <mxCell id="start" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="390" y="70" width="30" height="30" as="geometry"/>
+        <mxCell id="start" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1">
+          <mxGeometry height="30" width="30" x="390" y="70" as="geometry" />
         </mxCell>
-
-        <mxCell id="login" value="Login" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="340" y="130" width="130" height="50" as="geometry"/>
+        <mxCell id="login" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Login" vertex="1">
+          <mxGeometry height="50" width="130" x="340" y="130" as="geometry" />
         </mxCell>
-
-        <mxCell id="valid" value="Credentials valid?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="325" y="220" width="160" height="80" as="geometry"/>
+        <mxCell id="valid" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Credentials valid?" vertex="1">
+          <mxGeometry height="80" width="160" x="325" y="220" as="geometry" />
         </mxCell>
-
-        <mxCell id="error" value="Show login error" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="100" y="235" width="150" height="50" as="geometry"/>
+        <mxCell id="error" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Show login error" vertex="1">
+          <mxGeometry height="50" width="150" x="100" y="235" as="geometry" />
         </mxCell>
-
-        <mxCell id="dashboard" value="Open dashboard" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="340" y="350" width="130" height="50" as="geometry"/>
+        <mxCell id="dashboard" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Open dashboard" vertex="1">
+          <mxGeometry height="50" width="130" x="340" y="350" as="geometry" />
         </mxCell>
-
-        <mxCell id="action" value="Select required action" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="315" y="440" width="180" height="50" as="geometry"/>
+        <mxCell id="action" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Select required action" vertex="1">
+          <mxGeometry height="50" width="180" x="315" y="440" as="geometry" />
         </mxCell>
-
-        <mxCell id="portfolio" value="Create / manage portfolio" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="80" y="550" width="190" height="55" as="geometry"/>
+        <mxCell id="portfolio" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Create / manage portfolio" vertex="1">
+          <mxGeometry height="55" width="190" x="80" y="550" as="geometry" />
         </mxCell>
-
-        <mxCell id="trade" value="Buy / sell assets" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="320" y="550" width="170" height="55" as="geometry"/>
+        <mxCell id="trade" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Buy / sell assets" vertex="1">
+          <mxGeometry height="55" width="170" x="320" y="550" as="geometry" />
         </mxCell>
-
-        <mxCell id="analysis" value="Analytics / risk / rebalancing" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="540" y="550" width="210" height="55" as="geometry"/>
+        <mxCell id="analysis" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Analytics / risk / rebalancing" vertex="1">
+          <mxGeometry height="55" width="210" x="540" y="550" as="geometry" />
         </mxCell>
-
-        <mxCell id="reports" value="Generate report with graphs" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="320" y="650" width="190" height="55" as="geometry"/>
+        <mxCell id="reports" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Generate report with graphs" vertex="1">
+          <mxGeometry height="55" width="190" x="320" y="650" as="geometry" />
         </mxCell>
-
-        <mxCell id="save" value="Save changes to database" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="320" y="750" width="190" height="55" as="geometry"/>
+        <mxCell id="save" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Save changes to database" vertex="1">
+          <mxGeometry height="55" width="190" x="320" y="750" as="geometry" />
         </mxCell>
-
-        <mxCell id="logout" value="Logout" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="350" y="850" width="130" height="50" as="geometry"/>
+        <mxCell id="logout" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Logout" vertex="1">
+          <mxGeometry height="50" width="130" x="350" y="850" as="geometry" />
         </mxCell>
-
-        <mxCell id="end" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="395" y="940" width="30" height="30" as="geometry"/>
+        <mxCell id="end" parent="1" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1">
+          <mxGeometry height="30" width="30" x="395" y="940" as="geometry" />
         </mxCell>
-
-        <mxCell id="a1" edge="1" parent="1" source="start" target="login" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="a2" edge="1" parent="1" source="login" target="valid" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="a3" value="No" edge="1" parent="1" source="valid" target="error" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="a4" value="Retry" edge="1" parent="1" source="error" target="login" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="a5" value="Yes" edge="1" parent="1" source="valid" target="dashboard" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="a6" edge="1" parent="1" source="dashboard" target="action" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="a7" edge="1" parent="1" source="action" target="portfolio" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="a8" edge="1" parent="1" source="action" target="trade" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="a9" edge="1" parent="1" source="action" target="analysis" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="a10" edge="1" parent="1" source="portfolio" target="reports" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="a11" edge="1" parent="1" source="trade" target="reports" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="a12" edge="1" parent="1" source="analysis" target="reports" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="a13" edge="1" parent="1" source="reports" target="save" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="a14" edge="1" parent="1" source="save" target="logout" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="a15" edge="1" parent="1" source="logout" target="end" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a1" edge="1" parent="1" source="start" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#000000;" target="login">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" edge="1" parent="1" source="login" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#000000;" target="valid">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" edge="1" parent="1" source="valid" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#000000;" target="error" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" edge="1" parent="1" source="error" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#000000;" target="login" value="Retry">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" edge="1" parent="1" source="valid" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#000000;" target="dashboard" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a6" edge="1" parent="1" source="dashboard" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#000000;" target="action">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a7" edge="1" parent="1" source="action" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#000000;" target="portfolio">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a8" edge="1" parent="1" source="action" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#000000;" target="trade">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a9" edge="1" parent="1" source="action" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#000000;" target="analysis">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a11" edge="1" parent="1" source="trade" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#000000;" target="reports">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a13" edge="1" parent="1" source="reports" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#000000;" target="save">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a14" edge="1" parent="1" source="save" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#000000;" target="logout">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a15" edge="1" parent="1" source="logout" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#000000;" target="end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>

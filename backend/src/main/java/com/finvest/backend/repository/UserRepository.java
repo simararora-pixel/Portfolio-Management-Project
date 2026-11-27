@@ -1,0 +1,34 @@
+package com.finvest.backend.repository;
+
+import com.finvest.backend.domain.Role;
+import com.finvest.backend.domain.User;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.jpa.repository.Query;
+import org.springframework.data.repository.query.Param;
+
+import java.util.List;
+import java.util.Optional;
+
+public interface UserRepository extends JpaRepository<User, Integer> {
+    Optional<User> findByEmailIgnoreCase(String email);
+
+    boolean existsByEmailIgnoreCase(String email);
+
+    List<User> findByRole(Role role);
+
+    long countByRole(Role role);
+
+    List<User> findByPasswordHashIsNull();
+
+    @Query("""
+            select u from User u
+            where (:role is null or u.role = :role)
+              and (:active is null or u.active = :active)
+              and (:q is null or lower(u.name) like lower(concat('%', cast(:q as string), '%'))
+                              or lower(u.email) like lower(concat('%', cast(:q as string), '%')))
+            """)
+    Page<User> search(@Param("role") Role role, @Param("active") Boolean active,
+                      @Param("q") String q, Pageable pageable);
+}

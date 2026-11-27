@@ -1,108 +1,134 @@
-<mxfile host="app.diagrams.net" modified="2026-09-14T00:00:00.000Z" agent="Mozilla/5.0" version="24.7.17">
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0">
   <diagram id="portfomax-usecase" name="PortfoMax Use Case Diagram">
-    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+    <mxGraphModel dx="1471" dy="803" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
       <root>
-        <mxCell id="0"/>
-        <mxCell id="1" parent="0"/>
-
-        <mxCell id="boundary" value="PortfoMax Portfolio Management System" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=none;strokeColor=#000000;fontStyle=1;verticalAlign=top;spacingTop=10;" vertex="1" parent="1">
-          <mxGeometry x="260" y="60" width="1050" height="720" as="geometry"/>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="boundary" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=none;strokeColor=#000000;fontStyle=1;verticalAlign=top;spacingTop=10;" value="FinVest Portfolio Management System" vertex="1">
+          <mxGeometry height="720" width="1050" x="260" y="60" as="geometry" />
         </mxCell>
-
-        <mxCell id="manager" value="Portfolio Manager" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=none;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="70" y="330" width="120" height="160" as="geometry"/>
+        <mxCell id="uc_login" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" value="Login" vertex="1">
+          <mxGeometry height="60" width="170" x="40" y="60" as="geometry" />
         </mxCell>
-
-        <mxCell id="client" value="Client" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=none;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="1430" y="330" width="100" height="140" as="geometry"/>
+        <mxCell id="uc_dashboard" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" value="View Dashboard" vertex="1">
+          <mxGeometry height="60" width="170" x="40" y="145" as="geometry" />
         </mxCell>
-
-        <mxCell id="api" value="Market Data Provider API" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=none;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="1390" y="650" width="170" height="130" as="geometry"/>
+        <mxCell id="uc_clients" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" value="Manage Clients" vertex="1">
+          <mxGeometry height="60" width="170" x="40" y="230" as="geometry" />
         </mxCell>
-
-        <mxCell id="uc_login" value="Login" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" vertex="1" parent="boundary">
-          <mxGeometry x="40" y="60" width="170" height="60" as="geometry"/>
+        <mxCell id="uc_create" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" value="Create Portfolio" vertex="1">
+          <mxGeometry height="60" width="170" x="40" y="315" as="geometry" />
         </mxCell>
-        <mxCell id="uc_dashboard" value="View Dashboard" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" vertex="1" parent="boundary">
-          <mxGeometry x="40" y="145" width="170" height="60" as="geometry"/>
+        <mxCell id="uc_assets" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" value="Manage Assets" vertex="1">
+          <mxGeometry height="60" width="170" x="40" y="400" as="geometry" />
         </mxCell>
-        <mxCell id="uc_clients" value="Manage Clients" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" vertex="1" parent="boundary">
-          <mxGeometry x="40" y="230" width="170" height="60" as="geometry"/>
+        <mxCell id="uc_buy" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" value="Buy / Sell Assets" vertex="1">
+          <mxGeometry height="60" width="170" x="40" y="485" as="geometry" />
         </mxCell>
-        <mxCell id="uc_create" value="Create Portfolio" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" vertex="1" parent="boundary">
-          <mxGeometry x="40" y="315" width="170" height="60" as="geometry"/>
+        <mxCell id="uc_holdings" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" value="View Holdings" vertex="1">
+          <mxGeometry height="60" width="170" x="40" y="570" as="geometry" />
         </mxCell>
-        <mxCell id="uc_assets" value="Manage Assets" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" vertex="1" parent="boundary">
-          <mxGeometry x="40" y="400" width="170" height="60" as="geometry"/>
+        <mxCell id="uc_analytics" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" value="Portfolio Analytics" vertex="1">
+          <mxGeometry height="60" width="190" x="310" y="145" as="geometry" />
         </mxCell>
-        <mxCell id="uc_buy" value="Buy / Sell Assets" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" vertex="1" parent="boundary">
-          <mxGeometry x="40" y="485" width="170" height="60" as="geometry"/>
+        <mxCell id="uc_charts" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" value="View Charts" vertex="1">
+          <mxGeometry height="60" width="190" x="310" y="230" as="geometry" />
         </mxCell>
-        <mxCell id="uc_holdings" value="View Holdings" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" vertex="1" parent="boundary">
-          <mxGeometry x="40" y="570" width="170" height="60" as="geometry"/>
+        <mxCell id="uc_risk" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" value="Risk Analysis" vertex="1">
+          <mxGeometry height="60" width="190" x="310" y="315" as="geometry" />
         </mxCell>
-
-        <mxCell id="uc_analytics" value="Portfolio Analytics" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" vertex="1" parent="boundary">
-          <mxGeometry x="310" y="145" width="190" height="60" as="geometry"/>
+        <mxCell id="uc_rebalance" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" value="Rebalancing" vertex="1">
+          <mxGeometry height="60" width="190" x="310" y="400" as="geometry" />
         </mxCell>
-        <mxCell id="uc_charts" value="View Charts" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" vertex="1" parent="boundary">
-          <mxGeometry x="310" y="230" width="190" height="60" as="geometry"/>
+        <mxCell id="uc_reports" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" value="Generate Reports" vertex="1">
+          <mxGeometry height="60" width="190" x="310" y="485" as="geometry" />
         </mxCell>
-        <mxCell id="uc_risk" value="Risk Analysis" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" vertex="1" parent="boundary">
-          <mxGeometry x="310" y="315" width="190" height="60" as="geometry"/>
+        <mxCell id="uc_requests" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" value="Manage Client Requests" vertex="1">
+          <mxGeometry height="60" width="190" x="310" y="570" as="geometry" />
         </mxCell>
-        <mxCell id="uc_rebalance" value="Rebalancing" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" vertex="1" parent="boundary">
-          <mxGeometry x="310" y="400" width="190" height="60" as="geometry"/>
+        <mxCell id="uc_myportfolio" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" value="View Own Portfolio" vertex="1">
+          <mxGeometry height="60" width="200" x="720" y="145" as="geometry" />
         </mxCell>
-        <mxCell id="uc_reports" value="Generate Reports" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" vertex="1" parent="boundary">
-          <mxGeometry x="310" y="485" width="190" height="60" as="geometry"/>
+        <mxCell id="uc_top" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" value="View Top Performing Portfolio" vertex="1">
+          <mxGeometry height="60" width="240" x="700" y="245" as="geometry" />
         </mxCell>
-        <mxCell id="uc_requests" value="Manage Client Requests" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" vertex="1" parent="boundary">
-          <mxGeometry x="310" y="570" width="190" height="60" as="geometry"/>
+        <mxCell id="uc_live" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" value="View Live Market" vertex="1">
+          <mxGeometry height="60" width="200" x="720" y="345" as="geometry" />
         </mxCell>
-
-        <mxCell id="uc_myportfolio" value="View Own Portfolio" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" vertex="1" parent="boundary">
-          <mxGeometry x="720" y="145" width="200" height="60" as="geometry"/>
+        <mxCell id="uc_request" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" value="Submit Request to Manager" vertex="1">
+          <mxGeometry height="60" width="240" x="700" y="445" as="geometry" />
         </mxCell>
-        <mxCell id="uc_top" value="View Top Performing Portfolio" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" vertex="1" parent="boundary">
-          <mxGeometry x="700" y="245" width="240" height="60" as="geometry"/>
+        <mxCell id="uc_fetch" parent="boundary" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" value="Fetch Live Market Data" vertex="1">
+          <mxGeometry height="60" width="200" x="720" y="570" as="geometry" />
         </mxCell>
-        <mxCell id="uc_live" value="View Live Market" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" vertex="1" parent="boundary">
-          <mxGeometry x="720" y="345" width="200" height="60" as="geometry"/>
+        <mxCell id="manager" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=none;strokeColor=#000000;" value="Portfolio Manager" vertex="1">
+          <mxGeometry height="160" width="120" x="70" y="330" as="geometry" />
         </mxCell>
-        <mxCell id="uc_request" value="Submit Request to Manager" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" vertex="1" parent="boundary">
-          <mxGeometry x="700" y="445" width="240" height="60" as="geometry"/>
+        <mxCell id="client" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=none;strokeColor=#000000;" value="Client" vertex="1">
+          <mxGeometry height="140" width="100" x="1430" y="330" as="geometry" />
         </mxCell>
-        <mxCell id="uc_fetch" value="Fetch Live Market Data" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" vertex="1" parent="boundary">
-          <mxGeometry x="720" y="570" width="200" height="60" as="geometry"/>
+        <mxCell id="api" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=none;strokeColor=#000000;" value="Market Data Provider API" vertex="1">
+          <mxGeometry height="130" width="170" x="1390" y="650" as="geometry" />
         </mxCell>
-
-        <mxCell id="e1" edge="1" parent="1" source="manager" target="uc_login" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeColor=#000000;">
-          <mxGeometry relative="1" as="geometry"/>
+        <mxCell id="e1" edge="1" parent="1" source="manager" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeColor=#000000;" target="uc_login">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e2" edge="1" parent="1" source="manager" target="uc_dashboard" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e3" edge="1" parent="1" source="manager" target="uc_clients" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e4" edge="1" parent="1" source="manager" target="uc_create" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e5" edge="1" parent="1" source="manager" target="uc_assets" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e6" edge="1" parent="1" source="manager" target="uc_buy" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e7" edge="1" parent="1" source="manager" target="uc_holdings" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e8" edge="1" parent="1" source="manager" target="uc_analytics" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e9" edge="1" parent="1" source="manager" target="uc_charts" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e10" edge="1" parent="1" source="manager" target="uc_risk" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e11" edge="1" parent="1" source="manager" target="uc_rebalance" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e12" edge="1" parent="1" source="manager" target="uc_reports" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e13" edge="1" parent="1" source="manager" target="uc_requests" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-
-        <mxCell id="e14" edge="1" parent="1" source="client" target="uc_login" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e15" edge="1" parent="1" source="client" target="uc_myportfolio" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e16" edge="1" parent="1" source="client" target="uc_top" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e17" edge="1" parent="1" source="client" target="uc_live" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e18" edge="1" parent="1" source="client" target="uc_request" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e19" edge="1" parent="1" source="api" target="uc_fetch" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
-
-        <mxCell id="include" value="&lt;&lt;include&gt;&gt;" style="dashed=1;endArrow=open;html=1;strokeColor=#000000;" edge="1" parent="1" source="uc_live" target="uc_fetch">
-          <mxGeometry relative="1" as="geometry"/>
+        <mxCell id="e2" edge="1" parent="1" source="manager" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;" target="uc_dashboard">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="manager" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;" target="uc_clients">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="manager" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;" target="uc_create">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="manager" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;" target="uc_assets">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="manager" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;" target="uc_buy">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="manager" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;" target="uc_holdings">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="manager" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;" target="uc_analytics">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="manager" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;" target="uc_charts">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="manager" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;" target="uc_risk">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="manager" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;" target="uc_rebalance">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="manager" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;" target="uc_reports">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="manager" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;" target="uc_requests">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="client" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;" target="uc_login">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="client" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;" target="uc_myportfolio">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="client" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;" target="uc_top">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="client" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;" target="uc_live">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="1" source="client" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;" target="uc_request">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" edge="1" parent="1" source="api" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;" target="uc_fetch">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="include" edge="1" parent="1" source="uc_live" style="dashed=1;endArrow=open;html=1;strokeColor=#000000;" target="uc_fetch" value="&lt;&lt;include&gt;&gt;">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>

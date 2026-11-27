@@ -1,60 +1,117 @@
-<mxfile host="app.diagrams.net" modified="2026-09-14T00:00:00.000Z" agent="ChatGPT" version="24.7.17" type="device">
+<mxfile host="app.diagrams.net" agent="ChatGPT">
   <diagram id="portfomax-swimlane" name="PortfoMax Swimlane Diagram">
-    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+    <mxGraphModel dx="1717" dy="937" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
-        <mxCell id="0"/>
-        <mxCell id="1" parent="0"/>
-        <mxCell id="title" value="PortfoMax – Swimlane Diagram&#xa;Client Request for Portfolio Manager" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="260" y="20" width="650" height="60" as="geometry"/>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#000000;" value="FinVest – Swimlane Diagram&lt;br&gt;Client Request for Portfolio Manager" vertex="1">
+          <mxGeometry height="60" width="650" x="260" y="20" as="geometry" />
         </mxCell>
-        <mxCell id="laneClient" value="Client" style="swimlane;horizontal=0;startSize=35;fillColor=none;strokeColor=#000000;fontStyle=1;fontSize=16;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="40" y="100" width="250" height="650" as="geometry"/>
+        <mxCell id="laneClient" parent="1" style="swimlane;horizontal=0;startSize=35;fillColor=none;strokeColor=#000000;fontStyle=1;fontSize=16;fontColor=#000000;" value="Client" vertex="1">
+          <mxGeometry height="650" width="250" x="40" y="100" as="geometry" />
         </mxCell>
-        <mxCell id="laneSystem" value="System" style="swimlane;horizontal=0;startSize=35;fillColor=none;strokeColor=#000000;fontStyle=1;fontSize=16;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="290" y="100" width="300" height="650" as="geometry"/>
+        <mxCell id="start" parent="laneClient" style="ellipse;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="25" width="25" x="110" y="55" as="geometry" />
         </mxCell>
-        <mxCell id="laneManager" value="Portfolio Manager" style="swimlane;horizontal=0;startSize=35;fillColor=none;strokeColor=#000000;fontStyle=1;fontSize=16;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="590" y="100" width="300" height="650" as="geometry"/>
+        <mxCell id="login" parent="laneClient" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Login to PortfoMax" vertex="1">
+          <mxGeometry height="45" width="140" x="55" y="100" as="geometry" />
         </mxCell>
-        <mxCell id="laneDB" value="Database" style="swimlane;horizontal=0;startSize=35;fillColor=none;strokeColor=#000000;fontStyle=1;fontSize=16;fontColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="890" y="100" width="250" height="650" as="geometry"/>
+        <mxCell id="select" parent="laneClient" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Select Request Portfolio Manager" vertex="1">
+          <mxGeometry height="55" width="160" x="45" y="180" as="geometry" />
         </mxCell>
-
-        <mxCell id="start" value="" style="ellipse;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="laneClient"><mxGeometry x="110" y="55" width="25" height="25" as="geometry"/></mxCell>
-        <mxCell id="login" value="Login to PortfoMax" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="laneClient"><mxGeometry x="55" y="100" width="140" height="45" as="geometry"/></mxCell>
-        <mxCell id="select" value="Select Request Portfolio Manager" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="laneClient"><mxGeometry x="45" y="180" width="160" height="55" as="geometry"/></mxCell>
-        <mxCell id="details" value="Enter Request Details" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="laneClient"><mxGeometry x="55" y="270" width="140" height="45" as="geometry"/></mxCell>
-        <mxCell id="submit" value="Submit Request" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="laneClient"><mxGeometry x="55" y="350" width="140" height="45" as="geometry"/></mxCell>
-        <mxCell id="viewResponse" value="View Notification and Response" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="laneClient"><mxGeometry x="35" y="545" width="180" height="55" as="geometry"/></mxCell>
-        <mxCell id="end" value="" style="ellipse;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="laneClient"><mxGeometry x="110" y="625" width="25" height="25" as="geometry"/></mxCell>
-
-        <mxCell id="validate" value="Validate Request Details" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="laneSystem"><mxGeometry x="70" y="350" width="160" height="45" as="geometry"/></mxCell>
-        <mxCell id="save" value="Save Request" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="laneSystem"><mxGeometry x="70" y="430" width="160" height="45" as="geometry"/></mxCell>
-        <mxCell id="notifyManager" value="Notify Portfolio Manager" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="laneSystem"><mxGeometry x="70" y="510" width="160" height="45" as="geometry"/></mxCell>
-        <mxCell id="notifyClient" value="Notify Client with Response" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="laneSystem"><mxGeometry x="70" y="590" width="160" height="45" as="geometry"/></mxCell>
-
-        <mxCell id="viewRequests" value="View Client Requests" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="laneManager"><mxGeometry x="70" y="510" width="160" height="45" as="geometry"/></mxCell>
-        <mxCell id="review" value="Review Request" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="laneManager"><mxGeometry x="70" y="570" width="160" height="45" as="geometry"/></mxCell>
-        <mxCell id="decision" value="Accept Request?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="laneManager"><mxGeometry x="85" y="635" width="130" height="75" as="geometry"/></mxCell>
-
-        <mxCell id="store" value="Store Request in Database" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="laneDB"><mxGeometry x="45" y="430" width="160" height="65" as="geometry"/></mxCell>
-        <mxCell id="update" value="Update Request Status" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="laneDB"><mxGeometry x="45" y="635" width="160" height="65" as="geometry"/></mxCell>
-
-        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" edge="1" parent="1" source="start" target="login"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" edge="1" parent="1" source="login" target="select"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" edge="1" parent="1" source="select" target="details"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" edge="1" parent="1" source="details" target="submit"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" edge="1" parent="1" source="submit" target="validate"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" edge="1" parent="1" source="validate" target="save"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" edge="1" parent="1" source="save" target="store"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" edge="1" parent="1" source="save" target="notifyManager"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" edge="1" parent="1" source="notifyManager" target="viewRequests"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" edge="1" parent="1" source="viewRequests" target="review"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" edge="1" parent="1" source="review" target="decision"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e12" value="Yes / No" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" edge="1" parent="1" source="decision" target="update"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" edge="1" parent="1" source="update" target="notifyClient"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" edge="1" parent="1" source="notifyClient" target="viewResponse"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="e15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" edge="1" parent="1" source="viewResponse" target="end"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="details" parent="laneClient" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Enter Request Details" vertex="1">
+          <mxGeometry height="45" width="140" x="55" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="submit" parent="laneClient" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Submit Request" vertex="1">
+          <mxGeometry height="45" width="140" x="55" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="viewResponse" parent="laneClient" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="View Notification and Response" vertex="1">
+          <mxGeometry height="55" width="180" x="35" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="end" parent="laneClient" style="ellipse;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="25" width="25" x="110" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="laneSystem" parent="1" style="swimlane;horizontal=0;startSize=35;fillColor=none;strokeColor=#000000;fontStyle=1;fontSize=16;fontColor=#000000;" value="System" vertex="1">
+          <mxGeometry height="650" width="300" x="290" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="validate" parent="laneSystem" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Validate Request Details" vertex="1">
+          <mxGeometry height="45" width="160" x="70" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="save" parent="laneSystem" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Save Request" vertex="1">
+          <mxGeometry height="45" width="160" x="70" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="notifyManager" parent="laneSystem" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Notify Portfolio Manager" vertex="1">
+          <mxGeometry height="45" width="160" x="70" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="notifyClient" parent="laneSystem" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Notify Client with Response" vertex="1">
+          <mxGeometry height="45" width="160" x="70" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="laneManager" parent="1" style="swimlane;horizontal=0;startSize=35;fillColor=none;strokeColor=#000000;fontStyle=1;fontSize=16;fontColor=#000000;" value="Portfolio Manager" vertex="1">
+          <mxGeometry height="650" width="300" x="590" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="viewRequests" parent="laneManager" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="View Client Requests" vertex="1">
+          <mxGeometry height="45" width="160" x="70" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="review" parent="laneManager" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Review Request" vertex="1">
+          <mxGeometry height="45" width="160" x="70" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="decision" parent="laneManager" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Accept Request?" vertex="1">
+          <mxGeometry height="75" width="130" x="85" y="635" as="geometry" />
+        </mxCell>
+        <mxCell id="laneDB" parent="1" style="swimlane;horizontal=0;startSize=35;fillColor=none;strokeColor=#000000;fontStyle=1;fontSize=16;fontColor=#000000;" value="Database" vertex="1">
+          <mxGeometry height="650" width="250" x="890" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="store" parent="laneDB" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Store Request in Database" vertex="1">
+          <mxGeometry height="65" width="160" x="45" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="update" parent="laneDB" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Update Request Status" vertex="1">
+          <mxGeometry height="65" width="160" x="45" y="635" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="start" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" target="login">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="login" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" target="select">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="select" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" target="details">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="details" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" target="submit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="submit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" target="validate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="validate" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" target="save">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="save" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" target="store">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="save" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" target="notifyManager">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="notifyManager" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" target="viewRequests">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="viewRequests" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" target="review">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="review" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" target="decision">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="decision" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" target="update" value="Yes / No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="update" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" target="notifyClient">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="notifyClient" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" target="viewResponse">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="viewResponse" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;" target="end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
